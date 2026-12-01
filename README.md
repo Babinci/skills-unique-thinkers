@@ -1,31 +1,48 @@
 # Skills
 
-Mental frameworks from exceptional thinkers — distilled into AI skills.
-
-Each skill translates a unique way of seeing the world into something an AI agent can apply: Rick Rubin's ruthless curation, Tim Ferriss's decision compression. Not productivity hacks. Not templates. Actual thinking models, made usable.
-
-Works natively with [Claude Code](https://claude.com/claude-code), [OpenAI Codex](https://developers.openai.com/codex/skills), and [OpenCode](https://opencode.ai) via the `SKILL.md` format.
+Ways of thinking and working, written as skills for AI coding agents. Each one is a small `SKILL.md` that works in
+[Claude Code](https://claude.com/claude-code), [OpenAI Codex](https://developers.openai.com/codex/skills) and
+[OpenCode](https://opencode.ai).
 
 ## Skills
 
-- **[rick-rubin](./skills/rick-rubin/SKILL.md)** — Less, but better. Listen for what doesn't belong. Cut what doesn't earn its place.
-- **[tim-ferris](./skills/tim-ferris/SKILL.md)** — Decision compression. Subtract options until one bet remains, test it small, price the downside first.
+**Thinking**
+
+- **[rick-rubin](./skills/rick-rubin/SKILL.md)**: less, but better. Cut what doesn't earn its place.
+- **[ferriss](./skills/ferriss/SKILL.md)**: compress a stuck decision into one cheap, testable bet with the downside priced. *(Renamed from `tim-ferris`; re-link it if you installed the old name.)*
+- **[odysseus](./skills/odysseus/SKILL.md)**: find one ethical, non-obvious leverage move instead of more force.
+- **[explain-simply](./skills/explain-simply/SKILL.md)**: transfer a working mental model, then check it with one question.
+
+**Operating**
+
+- **[scout](./skills/scout/SKILL.md)**: read-only investigation with a fixed evidence contract: cited, capped, no mutations.
+- **[preflight](./skills/preflight/SKILL.md)**: go/no-go gate before anything costly or hard to undo.
+- **[retrospective](./skills/retrospective/SKILL.md)**: find the first decision where things went wrong, and the smallest fix.
+
+**Audio**
+
+- **[reaper](./skills/reaper/SKILL.md)**: work safely with the REAPER DAW: .rpp files, ReaScript, ReaPack, command-line renders.
 
 ## Install
 
+Clone the repo, then symlink the skills you want.
+
 ```bash
-git clone https://github.com/Babinci/skills.git ~/repos/skills
+git clone https://github.com/Babinci/skills-unique-thinkers.git ~/repos/skills
 
 # Claude Code
 ln -s ~/repos/skills/skills/rick-rubin ~/.claude/skills/rick-rubin
-ln -s ~/repos/skills/skills/tim-ferris ~/.claude/skills/tim-ferris
 
 # Codex
 ln -s ~/repos/skills/skills/rick-rubin ~/.agents/skills/rick-rubin
-ln -s ~/repos/skills/skills/tim-ferris ~/.agents/skills/tim-ferris
 
-# OpenCode reads ~/.claude/skills/ automatically — no extra step.
+# OpenCode reads ~/.claude/skills/ automatically, no extra step.
 ```
+
+## Open source, contributions welcome
+
+MIT. Use them, change them, send back what you learned. A new skill needs three things: when to use it, what it
+refuses to do, and one worked example.
 
 ## License
 
